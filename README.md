@@ -28,3 +28,10 @@ Primary and middle-school teachers, school leaders, teacher trainers, and a loca
 2. Use fictional examples only. Keep actual pupil names, work, images, recordings and school records out of AI prompts and this repository.
 3. Run the four-week sequence and grade the teacher capstone using the same criteria across schools.
 4. Report aggregate results and keep participant-level records in approved restricted storage.
+
+## Short training videos
+
+- [Check an AI-Drafted Lesson](Videos/check-an-ai-drafted-lesson.mp4?raw=true) (36 seconds) shows how to verify an AI-generated science lesson against the curriculum and correct a misleading claim.
+- [Protect Pupil Data When Using AI](Videos/protect-pupil-data.mp4?raw=true) (36 seconds) shows how to use fictional inputs and respond if pupil information is shared by mistake.
+
+Both clips are silent, with on-screen instructions. [Read both transcripts](Videos/README.md).
