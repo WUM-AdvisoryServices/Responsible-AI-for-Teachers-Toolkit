@@ -35,3 +35,14 @@ Primary and middle-school teachers, school leaders, teacher trainers, and a loca
 - [Protect Pupil Data When Using AI](Videos/protect-pupil-data.mp4?raw=true) (36 seconds) shows how to use fictional inputs and respond if pupil information is shared by mistake.
 
 Both clips are silent, with on-screen instructions. [Read both transcripts](Videos/README.md).
+
+## Project relevancy and target population
+
+[![Planning relevancy](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FResponsible-AI-for-Teachers-Toolkit%2Fmain%2Fvisuals%2Fgenerated%2Frelevancy.json)](visuals/generated/assessment.md)
+[![Planned SDG alignment](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FResponsible-AI-for-Teachers-Toolkit%2Fmain%2Fvisuals%2Fgenerated%2Fsdg.json)](visuals/project.json)
+
+![Planned target population by group. Planning categories and sources are in the demographic table.](visuals/generated/demographics.svg)
+
+[Demographic table and source](visuals/generated/demographics.md) · [Scoring and update guide](VISUALIZATION.md)
+
+Target groups and settings are planning assumptions pending field validation.

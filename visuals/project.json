@@ -1,0 +1,52 @@
+{
+  "project": "Responsible AI for Teachers",
+  "audience": "Primary and middle-school teachers and training partners",
+  "timezone": "Asia/Karachi",
+  "relevancy": {
+    "label": "Planning relevancy",
+    "start": null,
+    "end": null,
+    "priority_months": [],
+    "basis": "Dates and local priority months await confirmation in the published planning material.",
+    "colors": {
+      "high": "#166534",
+      "moderate": "#854d0e",
+      "low": "#475569"
+    }
+  },
+  "sdg": [
+    4
+  ],
+  "demographics": {
+    "source": "README.md · planning assumptions pending field validation",
+    "accent": "#087f72",
+    "dimensions": [
+      {
+        "label": "Target groups",
+        "categories": [
+          {
+            "label": "Primary and middle-school teachers",
+            "percent": null
+          },
+          {
+            "label": "School leaders and teacher trainers",
+            "percent": null
+          },
+          {
+            "label": "Local delivery partner",
+            "percent": null
+          }
+        ]
+      },
+      {
+        "label": "Planned setting",
+        "categories": [
+          {
+            "label": "Proposed four-week professional learning pilot",
+            "percent": null
+          }
+        ]
+      }
+    ]
+  }
+}
